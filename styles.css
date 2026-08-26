@@ -1251,6 +1251,8 @@ a {
   height: 24px !important;
   fill: #c85a32 !important;
   flex-shrink: 0 !important;
+}.contact-card {
+    border: none !important;
 }
 
 .contact-card p {
